@@ -4,8 +4,8 @@
 import { ContentRating, SourceIntents, type ExtensionInfo } from "@paperback/types";
 
 export default {
-  name: "Content Template",
-  description: "Template that shows the functionality of content providing extensions.",
+  name: "My Custom Repo",
+  description: "A custom repository for my content providing extensions.",
   version: "1.0.0-alpha.4",
   icon: "icon.png",
   language: "en",
